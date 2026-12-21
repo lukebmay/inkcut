@@ -38,6 +38,13 @@ Search `agents/` for that line. Skip `agents/.quarantine/`. Open
 the file whose sentence matches the task. Do not search
 `read_when`.
 
+The agent reads the required files, then the extended file, then
+the file they opened. When the requires links form a cycle, the
+agent starts at the file they opened, reads each file in the cycle
+once, and does not loop. The agent warns the user that the
+dependency is recursive and names the files. Either file in a
+two-file cycle is a valid place to start.
+
 The orchestrator reads only the relevant architecture files. Another
 agent opens the parts the task needs. That rule is
 [`roles/orchestrator.md`](roles/orchestrator.md).

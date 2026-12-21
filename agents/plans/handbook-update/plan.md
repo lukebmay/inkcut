@@ -4,16 +4,12 @@
 
 ## Goal
 
-The catalog installed here is 0.9.24. It was 0.9.23.
+The catalog installed here is 0.9.25. It was 0.9.24.
 A later agent brings the code in line with
-`agent-handbook changelog 0.9.23`. This plan does not
+`agent-handbook changelog 0.9.24`. This plan does not
 make those product edits. Each correction is a
 `handbook-<topic>` plan, and this file lists them.
 This plan stays off the queue.
-
-`agents/agent-handbook.toml` was written from the ids
-already installed. The declaration printed no note, so
-no id was left out.
 
 ## Guide
 
@@ -26,32 +22,37 @@ the changelog into this plan.
 ## Checks
 
 `catalog_version` in `agents/installed/.meta.toml` is
-`0.9.24`. `agent-handbook update` refreshed scripting
-to 2.12.0. The other installed ids were already ok.
-It left root `AGENTS.md`. It did not migrate a legacy
-layout. Nothing moved out of `agents/installed/`.
-`agents.py` was not restored. This plan is absent
-from [`../../priority.md`](../../priority.md).
+`0.9.25`. `agent-handbook update` refreshed scripting
+to 2.12.1 and testing to 3.1.5. The other installed
+ids were already ok. It left root `AGENTS.md`. It did
+not migrate a legacy layout. Nothing moved out of
+`agents/installed/`. `agents.py` was not restored.
+This plan is absent from
+[`../../priority.md`](../../priority.md).
 `local-agents` is not installed. This update did not
-pass `--all`. [handbook-xdg](../handbook-xdg/plan.md)
+pass `--all` or `--force`. No id was installed or
+uninstalled. [handbook-xdg](../handbook-xdg/plan.md)
 stays absent from that queue.
 
 ## This tree
 
-Catalog 0.9.24 changed no handbook seeds. This update
-does not edit `agents/handbook.md`, the role files,
-`plans/README.md`, or the architecture files.
+Catalog 0.9.25 is the reading order for `requires:`.
+This update inserted the missing sentences into
+Finding a rule in `agents/handbook.md`. It replaced
+the extension and override rows in
+`agents/glossary.md`. No user file amends an
+installed file, so none received `extends:`. There
+is no `architecture/` directory, so
+`agents/architecture.md` stays. No heading
+`What <name> is` needed a retitle. `project.md`
+already says `What this is`. Its Stack and
+Conventions are filled. They were not invented.
 
-`agents/architecture.md` still says "Opening a plan
-does not write this file." `agents/acceptance.md`
-still says "before or with the plan." Those files
-are not the blank seed. This plan does not edit
-them, and it does not open a handbook plan to edit
-them.
-
-The handbook plans opened for 0.9.18 are finished
-and archived. Later handbook plans use the
-`handbook-` prefix. Those archives were not moved.
+The role files, `plans/README.md`, and the
+architecture files were not edited. The handbook
+plans opened for 0.9.18 are finished and archived.
+Later handbook plans use the `handbook-` prefix.
+Those archives were not moved.
 
 ## Plans read
 
@@ -70,9 +71,10 @@ and archived. Later handbook plans use the
   uncommitted tree onto another checkout.
 - [handbook-xdg](../handbook-xdg/plan.md) is the
   earlier state-home correction. It stays off the
-  queue. It was not rewritten. It still matches the
-  XDG section: no install record only to hold a path,
-  state resolves each run, and logs stay in the state
+  queue. It was not rewritten. Scripting gained
+  `requires:` only. The XDG section is unchanged:
+  no install record only to hold a path, state
+  resolves each run, and logs stay in the state
   home.
 
 Archived plans were not reopened. No plan was
@@ -81,8 +83,7 @@ dropped. Nothing was taken off
 
 ## Corrections
 
-No `handbook-<topic>` plan was opened. Nothing lags
-the command-words rule. No plan tells an agent to
-keep a reserved-name list, to reject a user label
-because it equals a command word, or to put a user
-label in a slot that takes a command.
+No `handbook-<topic>` plan was opened. The 0.9.25
+change is how an agent reads a required file. It
+does not change product code. Nothing in the plans
+above lags that rule.
