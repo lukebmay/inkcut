@@ -4,12 +4,16 @@
 
 ## Goal
 
-The catalog installed here is 0.9.23. It was 0.9.20.
+The catalog installed here is 0.9.24. It was 0.9.23.
 A later agent brings the code in line with
-`agent-handbook changelog 0.9.20`. This plan does not
+`agent-handbook changelog 0.9.23`. This plan does not
 make those product edits. Each correction is a
 `handbook-<topic>` plan, and this file lists them.
 This plan stays off the queue.
+
+`agents/agent-handbook.toml` was written from the ids
+already installed. The declaration printed no note, so
+no id was left out.
 
 ## Guide
 
@@ -22,26 +26,21 @@ the changelog into this plan.
 ## Checks
 
 `catalog_version` in `agents/installed/.meta.toml` is
-`0.9.23`. `agent-handbook update` refreshed git to
-2.3.1 and scripting to 2.11.0. It left root `AGENTS.md`.
-It did not migrate a legacy layout. Nothing moved out
-of `agents/installed/`. `agents.py` was not restored.
-This plan is absent from [`../../priority.md`](../../priority.md).
+`0.9.24`. `agent-handbook update` refreshed scripting
+to 2.12.0. The other installed ids were already ok.
+It left root `AGENTS.md`. It did not migrate a legacy
+layout. Nothing moved out of `agents/installed/`.
+`agents.py` was not restored. This plan is absent
+from [`../../priority.md`](../../priority.md).
 `local-agents` is not installed. This update did not
 pass `--all`. [handbook-xdg](../handbook-xdg/plan.md)
 stays absent from that queue.
 
 ## This tree
 
-`agents/handbook.md` matched the pre-0.9.23 seed. It
-now has the current seed. Handbook updates points at
-`agents/handbook-updates.md`.
-
-`agents/roles/delegate.md` and
-`agents/roles/orchestrator.md` are rewritten guides.
-This update does not edit them. The regression
-sentence and the disposable-pass link stay out of
-those files.
+Catalog 0.9.24 changed no handbook seeds. This update
+does not edit `agents/handbook.md`, the role files,
+`plans/README.md`, or the architecture files.
 
 `agents/architecture.md` still says "Opening a plan
 does not write this file." `agents/acceptance.md`
@@ -64,9 +63,11 @@ and archived. Later handbook plans use the
   edit the guide. It was not rewritten. It is not a
   handbook plan.
 - [cli-install-update-data](../cli-install-update-data/plan.md)
-  was not rewritten. A dirty tree installs only. It
-  does not copy an uncommitted tree onto another
-  checkout.
+  was not rewritten. It does not keep a reserved-name
+  list, reject a user label that equals a command
+  word, or put a user label in a command slot. A
+  dirty tree installs only. It does not copy an
+  uncommitted tree onto another checkout.
 - [handbook-xdg](../handbook-xdg/plan.md) is the
   earlier state-home correction. It stays off the
   queue. It was not rewritten. It still matches the
@@ -80,6 +81,8 @@ dropped. Nothing was taken off
 
 ## Corrections
 
-No `handbook-<topic>` plan was opened. No product
-file namespaces a home by hostname. No product file
-copies an uncommitted tree onto another checkout.
+No `handbook-<topic>` plan was opened. Nothing lags
+the command-words rule. No plan tells an agent to
+keep a reserved-name list, to reject a user label
+because it equals a command word, or to put a user
+label in a slot that takes a command.
