@@ -1,4 +1,4 @@
-# _bugs
+# Bugs
 
 **Rank:** 3
 

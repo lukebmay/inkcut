@@ -51,6 +51,6 @@ file. That install is this update.
 - [handbook-xdg](../handbook-xdg/plan.md) stays off the
   queue. It is the earlier state-home correction.
 - [handbook-bugs-dir](../handbook-bugs-dir/plan.md) records
-  the move from `plans/_bugs/` to `plans/bugs/`. This
-  update does not do that move.
+  the move from `plans/_bugs/` to `plans/bugs/`. The
+  move is done.
 
