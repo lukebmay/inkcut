@@ -4,29 +4,29 @@
 
 ## Goal
 
-inkcut's installed handbook is catalog 0.9.28. Before this
-update it was 0.9.25. A later agent reads
-`agent-handbook changelog 0.9.25` and brings the code in line
+inkcut's installed handbook is catalog 0.9.33. Before this
+update it was 0.9.28. A later agent reads
+`agent-handbook changelog 0.9.28` and brings the code in line
 with that range. This plan does not make those product edits.
 It does not copy the changelog. Each correction is a
 `handbook-<topic>` plan, and this file lists them. This plan
 stays off the queue.
 
-The previous update in this file was 0.9.24 to 0.9.25. That
+The previous update in this file was 0.9.25 to 0.9.28. That
 range is done.
 
 ## Guide
 
 [`handbook-updates.md`](../../handbook-updates.md). The range
-is `agent-handbook changelog 0.9.25`. A newer entry replaces
+is `agent-handbook changelog 0.9.28`. A newer entry replaces
 an older one on the same rule.
 
 ## Checks
 
 `catalog_version` in `agents/installed/.meta.toml` is
-`0.9.28`. Root `AGENTS.md` names
+`0.9.33`. Root `AGENTS.md` names
 `agents/installed/handbook.md`. That file is installed.
-`agents/handbook.md` is gone. It had no `extends:`.
+`agents/handbook.md` is absent. It had no `extends:`.
 `agent-handbook update` did not pass `--all` or `--force`.
 No file moved out of `agents/installed/`. This plan is absent
 from [`../../priority.md`](../../priority.md).
@@ -37,20 +37,60 @@ The handbook plans opened for 0.9.18 are finished
 and archived. Later handbook plans use the `handbook-`
 prefix.
 
-`agents/architecture.md` is a rewritten guide. This update
-does not edit it and does not open a plan to remove it.
+`agents/architecture.md` is the guide. There is no
+`agents/architecture/facts.md`. This update does not edit
+that guide and does not open a plan to replace it.
 
-`0.9.26` is shellrc command lists and `workon`. `0.9.27`
-is `shellrc install` and `shellrc configure`. This repo does
-not ship those commands. No new plan for that range.
-`0.9.28` makes `agents/installed/handbook.md` the every-turn
-file. That install is this update.
+`agents/roles/developer.md` and
+`agents/roles/code-reviewer.md` keep the sentences this
+repo added. They now follow the change kind in catalog
+`testing.md`. A behavior change gets a tester. They do
+not tell anyone to re-run the whole acceptance list.
+`agents/roles/tester.md` is the new tester seed.
+`agents/roles/regression.md` did not gain that duty.
+
+`agents/roles/orchestrator.md`, `agents/issues.md`, and
+`agents/plans/README.md` are project rewrites. They were
+not replaced. The orchestrator still reads
+`architecture.md` and every part file, and a disposable
+pass there still leaves a miss open when the person sees
+it. Catalog 0.9.29 closes the verified row when the same
+check failed before the fix and passed after, and a later
+sighting is a new row. Catalog 0.9.32 reads
+`architecture/facts.md` and only the parts the task needs.
+Catalog 0.9.33 puts `Accepted: YYYY-MM-DD` on a goal
+block while that goal and the current behavior differ.
+This repo's plan procedure does not. `agents/issues.md`
+has no heading `A row with no mark`. None of that is a
+product-code correction.
+
+Living plans were compared to `agents/architecture.md`.
+None of them tells the next agent to build a decision
+that guide no longer wants. Open issues are none.
 
 ## Corrections
+
+No new topic plan for 0.9.29 through 0.9.33.
+
+- 0.9.29 is when a disposable pass closes a miss. It
+  does not change product code. No living plan tells an
+  agent to close a miss on a pass that never failed first.
+- 0.9.30 is the `bash` tag on a shared shell example.
+  The fenced shell examples in this repo already use
+  `bash`. There is no `zsh` fence. No plan.
+- 0.9.31 is which check follows the kind of change, and
+  the tester role. The role files carry that. It does
+  not change product code.
+- 0.9.32 marks an open issue a change can affect, and
+  scans living plans when a decision changes. Open
+  issues are none. It does not change product code.
+- 0.9.33 is the accepted date on a goal block, and
+  comparing an unmarked row to a goal before a test.
+  This guide has no goal block. Open issues are none.
+  It does not change product code.
 
 - [handbook-xdg](../handbook-xdg/plan.md) stays off the
   queue. It is the earlier state-home correction.
 - [handbook-bugs-dir](../handbook-bugs-dir/plan.md) records
   the move from `plans/_bugs/` to `plans/bugs/`. The
   move is done.
-

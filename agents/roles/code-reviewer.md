@@ -14,15 +14,15 @@ fits the problem, then that the code fits the change.
 
 Check that tests, symbols, comments, help, and other
 documentation this change makes stale were updated, and that
-the developer named the acceptance tests to re-run. Those
-tests come from the symbols the diff touched, then their
-callers, then tests that mention those names, refined by
-arguments. The search does not stop at the first name. The
-task does not list those tests beforehand. The symbol names
-are not a check's permanent key. The search misses a test
-that covers the behavior and never says the symbol, a
-rename, and a mention that cannot be affected. A separate
-periodic run still re-runs the whole acceptance list.
+the note names the kind of change and the checks that kind
+requires. Those checks come from catalog `testing.md`, What
+kind of change. A behavior change called complete on a
+search, or on a unit that cannot see the result a person
+would notice, is a defect. The search for a stale name
+still walks the symbols the diff touched, then their
+callers, then tests that mention those names. It does not
+stop at the first name. A rename, and a mention that
+cannot be affected, are not that test.
 
 A defect comes back with the remedy. Do not rewrite the change
 yourself unless the brief tells you to fix a named defect.

@@ -1,7 +1,7 @@
 ---
 title: Documentation
 order: 60
-version: 4.9.5
+version: 4.9.6
 ---
 
 # Documentation
@@ -37,7 +37,7 @@ human checklist.
 | What words mean | `agents/glossary.md` |
 | Open rule conflicts and leftovers | `agents/conflicts.md`. **Active** and **Leftovers**. The rules are in that file |
 | Retired conflict decisions | `agents/conflicts-resolved.md`. Not rules. The rules are in that file |
-| When work is complete | `agents/acceptance.md` |
+| What the product should still do | `agents/acceptance.md`. A slice is complete when `agents/testing.md` says so. |
 | This piece of work | a directory `agents/plans/<name>/`. The entry is `plan.md`. A task is `tasks/<bucket>/<task>/task.md` |
 | How we test | `agents/testing.md` (project) / catalog `testing.md` |
 | User-facing help | `docs/user/` |

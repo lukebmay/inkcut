@@ -1,7 +1,7 @@
 ---
 title: Handbook
 order: 15
-version: 1.0.0
+version: 1.0.1
 ---
 
 # Handbook
@@ -250,8 +250,8 @@ A role is assigned only in one of these ways:
 1. Your prompt says you are a delegate. Read
    [`roles/delegate.md`](../roles/delegate.md) and follow it.
 1. Your prompt names `developer` (a senior developer),
-   `code reviewer`, `architect`, `maid`, or `regression`.
-   Read that role file as well.
+   `tester`, `code reviewer`, `architect`, `maid`, or
+   `regression`. Read that role file as well.
 
 Role files live in [`roles/`](../roles/). The prompt that assigns the
 role is what makes it true. A file cannot assign a role to the

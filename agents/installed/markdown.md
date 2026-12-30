@@ -21,6 +21,11 @@ When to use: Writing or editing markdown docs, plans, tasks, or README prose.
 
 - Fenced blocks with a language tag when possible
 - Avoid indented (4-space) code blocks
+- A fenced shell example uses the language tag `bash`. Write the
+  example so it runs in bash and in zsh, because markdown
+  highlighters rarely color zsh. Use the tag `zsh` only when the
+  example uses syntax bash does not accept. The sentence before
+  that fence says the example is zsh-only.
 
 ## Links
 

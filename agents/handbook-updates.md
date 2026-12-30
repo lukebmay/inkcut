@@ -56,11 +56,12 @@ since the recorded version:
   the new follow-through sentences from that seed,
   even when the file is no longer the seed. Add
   the sentences about documentation this change
-  makes stale, and about the acceptance tests
-  named from the symbols the diff touched. Do not
-  replace the file with the seed. Keep a sentence
-  the project added. Do not add that duty to the
-  regression role.
+  makes stale, and about the change kind in catalog
+  `testing.md`. A behavior change gets a tester. Do
+  not add a duty to re-run the whole acceptance
+  list. Do not replace the file with the seed. Keep
+  a sentence the project added. Do not add that
+  duty to the regression role.
 
 Do not hand-edit `agents/installed/` or root
 `AGENTS.md`. Do not edit the catalog during a

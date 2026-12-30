@@ -17,12 +17,32 @@ Update tests, symbols, comments, help, and other documentation
 this change makes stale. After the change, search the symbols
 the diff touched, then their callers, then tests that mention
 those names. Do not stop at the first name. Refine by
-arguments, and name the acceptance tests to re-run. The task
-does not list those tests beforehand. The symbol names are not
-a check's permanent key. The search misses a test that covers
-the behavior and never says the symbol, a rename, and a
-mention that cannot be affected. A separate periodic run still
-re-runs the whole acceptance list.
+arguments. The task does not list those tests beforehand.
+The symbol names are not a check's permanent key. The search
+misses a test that covers the behavior and never says the
+symbol, a rename, and a mention that cannot be affected.
+
+The kind of change decides the check. The kinds are catalog
+`testing.md`, What kind of change. Test while you work, on
+the code you are touching. Before the edit, run the behavior
+check when a failing run would show what the change has to
+do. A task line that says "no tests" does not cancel a
+behavior check. "No full suite" means do not run every
+story. You do not start the tester. The orchestrator does.
+An example in that section is one case of the kind.
+
+When the change can alter a behavior an open issue
+already names, mark that issue. The mark names the
+change and says to verify that behavior before
+editing. It does not close the row. Search for that
+behavior. Do not read the whole issue history.
+
+Before you start an issue or a plan that has no such
+mark, follow
+[A row with no mark](../issues.md#a-row-with-no-mark).
+A newer goal is compared before a test. A test that
+still fails the old behavior is not a reason to
+implement the old plan.
 
 When the task is a bug, reproduce it if that is possible and not
 expensive.

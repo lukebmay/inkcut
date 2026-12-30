@@ -1,8 +1,8 @@
 schema = 1
 tool_version = "0.8.0"
-catalog_version = "0.9.28"
+catalog_version = "0.9.33"
 installed_at = "2026-11-06T22:30:21+00:00"
-updated_at = "2026-12-24T22:09:43+00:00"
+updated_at = "2026-12-30T22:01:29+00:00"
 
 [[files]]
 id = "ansi-colors"
@@ -23,8 +23,8 @@ read_when = "Adding or editing source comments."
 [[files]]
 id = "documentation"
 path = "documentation.md"
-version = "4.9.5"
-sha256 = "da8731e1587f135c390b23cd6ac9229bedc9c10d8c03ed353e788ddf8511f2a3"
+version = "4.9.6"
+sha256 = "791be3d932f335a597eddb970881d9fd7929355e8c9c3968346dfbf32a924bd6"
 title = "Documentation"
 read_when = "Writing architecture, user docs, human-facing checklists, or choosing where “why” lives."
 
@@ -39,8 +39,8 @@ read_when = "Before any commit, push, branch, merge, rebase, or release-ladder w
 [[files]]
 id = "handbook"
 path = "handbook.md"
-version = "1.0.0"
-sha256 = "06279ccab5cd3ec1a6c7a418e8812f965b60f2a7fd88f887fb8902304fac4898"
+version = "1.0.1"
+sha256 = "26985ab6f928dc7f459de64d9e8963b0c7377d069e2c2c771b7fe85b55ce6a45"
 title = "Handbook"
 read_when = "ALWAYS"
 
@@ -63,8 +63,8 @@ read_when = "Writing or reviewing Python."
 [[files]]
 id = "markdown"
 path = "markdown.md"
-version = "2.0.1"
-sha256 = "091f00f251f92a3a47981ae15732f8d25cb426e1f6a5e50d46f233a5d9262623"
+version = "2.1.0"
+sha256 = "43b7a3f087d81709489d48d46fb48cbc86018bf27c5e14d81ddb7c88c1735ccb"
 title = "Markdown"
 read_when = "Writing or editing markdown docs, plans, tasks, or README prose."
 
@@ -87,7 +87,7 @@ read_when = "Before a checkout on another machine, open this file. Also before S
 [[files]]
 id = "testing"
 path = "testing.md"
-version = "3.1.6"
-sha256 = "2aa3cfae514654772ac1a7634c76bef80302d74b6ddc47ec8f3d010f7cee338c"
+version = "3.2.2"
+sha256 = "cab43e3b5510df238fffa7657676c8b3db5837c802d1750dde5b9a8570760c26"
 title = "Testing"
 read_when = "Adding tests, changing test strategy, or enabling an optional feature."
