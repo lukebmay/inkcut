@@ -1,8 +1,8 @@
 schema = 1
 tool_version = "0.8.0"
-catalog_version = "0.9.33"
+catalog_version = "0.9.36"
 installed_at = "2026-11-06T22:30:21+00:00"
-updated_at = "2026-12-30T22:01:29+00:00"
+updated_at = "2026-12-31T16:42:56+00:00"
 
 [[files]]
 id = "ansi-colors"

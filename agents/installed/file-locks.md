@@ -9,6 +9,12 @@ When to use: Before editing a file, taking a plan, or writing a row of agents/pr
   start time of that process. The start time is when the
   operating system started the process. The agent reads it
   when it creates the lock.
+- The process is the one still running after the command
+  that writes the lock returns. Walk parents from this
+  shell until that process. Read its id and field 22 of
+  `/proc/<pid>/stat`. The hostname is the output of
+  `hostname`. Do not scan the process table. Do not pick a
+  process by name.
 - The create fails when the lock file already exists. Two
   agents cannot both create it.
 - The agent that creates a file lock deletes it when that

@@ -10,13 +10,18 @@ You are the senior developer for the brief. Read [`delegate.md`](delegate.md)
 first. How a sentence is written
 is [Clarity](../installed/handbook.md#clarity).
 
-Investigate, implement, and run the checks the brief names. Prefer
-the change that fits the guide. Do not widen the task.
+Read the brief, the files it names, and the code those files
+point at for this change. Stop when the edit is named. Do not
+read the tree to learn the product. Implement, and run the
+checks the brief names. Prefer the change that fits the guide.
+Do not widen the task.
 
 Update tests, symbols, comments, help, and other documentation
 this change makes stale. After the change, search the symbols
 the diff touched, then their callers, then tests that mention
-those names. Do not stop at the first name. Refine by
+those names. Do not stop at the first name in this repository. The search
+stays inside the repository. When the callers in this repository
+are named, stop reading. Refine by
 arguments. The task does not list those tests beforehand.
 The symbol names are not a check's permanent key. The search
 misses a test that covers the behavior and never says the
