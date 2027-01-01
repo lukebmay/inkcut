@@ -4,7 +4,13 @@
 
 ## Goal
 
-inkcut's installed handbook is catalog 0.9.36. Before this
+The installed handbook is catalog 0.9.37. Before this
+update it was 0.9.36. The tester sentences were carried
+into the role files in this update. A behavior change
+does not get a tester. This update does not make product
+edits. It stays off the queue. The older notes stay below.
+
+inkcut's installed handbook was catalog 0.9.36. Before that
 update it was 0.9.33. A later agent reads
 `agent-handbook changelog 0.9.33` and brings the code in line
 with that range. This plan does not make those product edits.
@@ -24,7 +30,7 @@ an older one on the same rule.
 ## Checks
 
 `catalog_version` in `agents/installed/.meta.toml` is
-`0.9.36`. Root `AGENTS.md` names
+`0.9.37`. Root `AGENTS.md` names
 `agents/installed/handbook.md`. That file is installed.
 `agents/handbook.md` is absent. It had no `extends:`.
 `agent-handbook update` did not pass `--all` or `--force`.
@@ -97,7 +103,7 @@ No new topic plan for 0.9.29 through 0.9.33.
 
 ## Catalog 0.9.36
 
-The installed catalog is 0.9.36. Before this update it was
+The installed catalog was 0.9.36. Before that update it was
 0.9.33. A later agent reads `agent-handbook changelog 0.9.33`.
 A newer entry replaces an older one on the same rule. This
 plan does not make product edits.
@@ -119,3 +125,30 @@ not create `agents/architecture.md`.
 seed was not copied over it. Where that file already
 keeps a miss open when the person still sees it, that
 sentence stays.
+
+## Catalog 0.9.37
+
+The installed catalog is 0.9.37. Before this update it was
+0.9.36. A later agent reads `agent-handbook changelog 0.9.36`.
+A newer entry replaces an older one on the same rule. This
+plan does not make product edits.
+
+`0.9.37` replaces the rule that a behavior change gets a
+tester. The developer, while developing, runs tests to see
+the baseline, to experiment, and to verify the behavior.
+The reviewer, when the code looks like it might be wrong,
+runs a test to confirm that problem. The reviewer does not
+run the suite as a routine. The orchestrator does not assign
+a tester for a behavior change. A tester is a suite run or
+an acceptance run, outside that loop. A rename, a test-only
+edit, and a tool bump still do not get a tester.
+
+The tester sentences were carried into the role files in this
+update: `agents/roles/developer.md`,
+`agents/roles/code-reviewer.md`, `agents/roles/orchestrator.md`,
+`agents/roles/tester.md`, and `agents/handbook-updates.md`.
+The files were not replaced. A sentence the project added
+stays. No duty to re-run the whole acceptance list was
+added. That duty was not added to the regression role.
+No product edit. No new topic plan. This plan stays off
+the queue.

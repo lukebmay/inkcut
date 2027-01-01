@@ -106,11 +106,29 @@ config key rename with no new behavior is a search. A
 migration that changes what a person gets is a behavior
 change, and the specimen is the old data.
 
-The developer runs these checks while working, on the
-code they are touching. The tester runs the user-level
-check for a behavior change. A host that has to survive
-a gesture is one example of that behavior. The tester
-is told the behavior, not the diff.
+The developer, while developing, runs tests to see
+the baseline, to experiment, and to verify the
+behavior. A task line that says "no tests" does not
+cancel that. "No full suite" means do not run every
+story.
+
+The reviewer, when the code looks like it might be
+wrong, runs a test to confirm that problem. A named
+check the note does not show passing is one reason
+to suspect that. The reviewer does not run the suite
+as a routine, and does not run the developer's
+checks again when the note already shows them
+passing.
+
+The orchestrator does not assign a tester for a
+behavior change. The developer and the reviewer
+already test that slice. A tester is outside that
+loop. Assign a tester for a suite run or an
+acceptance run. The prompt for that run says what
+should be true. It does not paste the diff.
+
+A rename, a test-only edit, and a tool bump still
+do not get a tester.
 
 ## Optional features in dev (FIRM)
 

@@ -102,14 +102,25 @@ Start a subagent only for that work. Put this in its prompt, in
 this order:
 
 1. The role sentence: "You are a delegate." Name `developer`
-   (a senior developer), `code reviewer`, `architect`,
-   `maid`, or `regression` when that is the role.
+   (a senior developer), `tester`, `code reviewer`,
+   `architect`, `maid`, or `regression` when that is the
+   role.
 1. The path of [`delegate.md`](delegate.md), plus the role file.
 1. The task path, the checks, and the architecture files that
    are the start.
 
 Do not paste this handbook into the prompt. Children do not spawn.
 A code reviewer starts after the developer has returned.
+
+The orchestrator does not assign a tester for a
+behavior change. The developer and the reviewer
+already test that slice. A tester is outside that
+loop. Assign a tester for a suite run or an
+acceptance run. The prompt for that run says what
+should be true. It does not paste the diff.
+
+A rename, a test-only edit, and a tool bump still
+do not get a tester.
 
 Start a new subagent for each assignment. Do not resume an old
 one unless the human asks.

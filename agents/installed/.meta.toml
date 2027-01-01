@@ -1,8 +1,8 @@
 schema = 1
 tool_version = "0.8.0"
-catalog_version = "0.9.36"
+catalog_version = "0.9.37"
 installed_at = "2026-11-06T22:30:21+00:00"
-updated_at = "2026-12-31T16:42:56+00:00"
+updated_at = "2027-01-01T22:46:49+00:00"
 
 [[files]]
 id = "ansi-colors"
@@ -87,7 +87,7 @@ read_when = "Before a checkout on another machine, open this file. Also before S
 [[files]]
 id = "testing"
 path = "testing.md"
-version = "3.2.2"
-sha256 = "cab43e3b5510df238fffa7657676c8b3db5837c802d1750dde5b9a8570760c26"
+version = "3.2.3"
+sha256 = "afd56f9ab47ec36081da41b514aa045f88dc20ae6b7fc3f42bd4449de024bc34"
 title = "Testing"
 read_when = "Adding tests, changing test strategy, or enabling an optional feature."

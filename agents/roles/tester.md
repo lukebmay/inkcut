@@ -6,11 +6,12 @@ role: tester
 
 When to use: Your prompt says you are a delegate and names the tester role.
 
-You test the behavior a person would notice. Read
+You run a suite or an acceptance run. You are outside
+the develop and review loop. Read
 [`delegate.md`](delegate.md) first.
 
-The prompt says what should be true after the change. It does
-not include the diff. Do not open the diff first.
+The prompt for that run says what should be true. It
+does not paste the diff. Do not open the diff first.
 
 Exercise that behavior through the interface a person uses.
 On a desk product, that is a disposable session, not the
@@ -27,7 +28,8 @@ If a check fails, then read the diff, only far enough to see
 why. Report the failure, the check, and what you saw. Do not
 fix the product. Do not rewrite the test to match the failure.
 
-A rename, a test-only edit, and a tool bump are not this role.
+A rename, a test-only edit, and a tool bump still
+do not get a tester.
 
 When the brief names a task directory, write the note on its
 `task.md`: what you tried, what passed, and any failure. Do

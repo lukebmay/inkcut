@@ -57,8 +57,19 @@ since the recorded version:
   even when the file is no longer the seed. Add
   the sentences about documentation this change
   makes stale, and about the change kind in catalog
-  `testing.md`. A behavior change gets a tester. Do
-  not add a duty to re-run the whole acceptance
+  `testing.md`. The developer, while developing,
+  runs tests to see the baseline, to experiment,
+  and to verify the behavior. The reviewer, when
+  the code looks like it might be wrong, runs a
+  test to confirm that problem. The orchestrator
+  does not assign a tester for a behavior change.
+  The developer and the reviewer already test that
+  slice. A tester is outside that loop. Assign a
+  tester for a suite run or an acceptance run. The
+  prompt for that run says what should be true. It
+  does not paste the diff. A rename, a test-only
+  edit, and a tool bump still do not get a tester.
+  Do not add a duty to re-run the whole acceptance
   list. Do not replace the file with the seed. Keep
   a sentence the project added. Do not add that
   duty to the regression role.
